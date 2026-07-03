@@ -1,0 +1,22 @@
+# Data (keep out of git — too large / re-downloadable)
+data/raw/*.csv
+data/raw/*.json
+data/processed/*.csv
+!data/raw/SOURCES.md
+
+# Models (large binaries — track separately or with git-lfs if needed)
+models/*.pkl
+models/*.json
+models/*.joblib
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
